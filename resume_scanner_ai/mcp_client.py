@@ -55,18 +55,25 @@ def call_mcp_tool(tool_name: str, arguments: dict):
 
 
 def rank_resumes_via_mcp(resume_folder: str, jd_path: str):
-    result = call_mcp_tool(
-        "rank_all_resumes",
-        {
-            "resume_folder": resume_folder,
-            "jd_path": jd_path
-        }
-    )
-
-    if isinstance(result, dict):
-        return [result]
-
-    return result
+    try:
+        result = call_mcp_tool(
+            "rank_all_resumes",
+            {
+                "resume_folder": resume_folder,
+                "jd_path": jd_path
+            }
+        )
+        if isinstance(result, dict):
+            return [result]
+        if result:
+            return result
+        raise RuntimeError("empty result from MCP server")
+    except Exception as e:
+        # Fallback for environments that can't spawn the MCP stdio subprocess
+        # (e.g. some hosted/cloud sandboxes). Same ranking logic, called directly.
+        print(f"[mcp_client] MCP path unavailable ({e}); using direct fallback.")
+        from ranker import rank_resumes
+        return rank_resumes(resume_folder, jd_path)
 
 
 def match_cv_with_jd_via_mcp(resume_path: str, jd_path: str):
