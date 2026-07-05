@@ -1,0 +1,21 @@
+Jordan Lee
+jordan.lee@example.com | (555) 233-4417 | Seattle, WA
+
+SUMMARY
+Frontend developer focused on building responsive, accessible web interfaces. Strong eye for
+design systems and component-driven development.
+
+SKILLS
+JavaScript, React, HTML, CSS, Node.js, Git
+
+EXPERIENCE
+Frontend Developer — Pixelwave Studio (2022 – Present)
+- Built responsive UIs in React with reusable component libraries in HTML and CSS.
+- Integrated frontend apps with backend services over REST using JavaScript.
+- Collaborated with designers on a shared design system.
+
+Web Development Intern — Loop Creative (2021)
+- Developed marketing pages in HTML, CSS, and JavaScript.
+
+EDUCATION
+B.A. Interactive Media — Harbor University (2022)

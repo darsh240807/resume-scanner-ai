@@ -1,0 +1,13 @@
+# --- MCP server/client ---
+mcp
+
+# --- Semantic matching ---
+sentence-transformers
+
+# --- File parsing (PDF + DOCX) ---
+PyMuPDF
+python-docx
+
+# --- Frontend + data ---
+streamlit
+pandas

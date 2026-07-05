@@ -1,0 +1,21 @@
+Priya Nair
+priya.nair@example.com | (555) 077-8890 | Austin, TX
+
+SUMMARY
+Data-oriented developer with a strong Python and SQL foundation and growing machine learning
+experience. Enjoys turning messy datasets into clean, analysis-ready pipelines.
+
+SKILLS
+Python, SQL, Pandas, Machine Learning, Data Analysis, Git, Excel
+
+EXPERIENCE
+Data Analyst — Meridian Retail (2022 – Present)
+- Wrote Python and SQL to clean, join, and analyze large sales datasets with Pandas.
+- Built simple machine learning models for customer segmentation.
+- Tracked work in Git and collaborated on shared analysis notebooks.
+
+Analytics Intern — Cedar Insights (2021)
+- Performed exploratory data analysis and reporting in Python and Excel.
+
+EDUCATION
+B.S. Information Systems — Lakeside College (2022)

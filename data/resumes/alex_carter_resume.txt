@@ -1,0 +1,24 @@
+Alex Carter
+alex.carter@example.com | (555) 014-2231 | San Jose, CA
+
+SUMMARY
+Backend-focused Python Developer with hands-on experience building and shipping REST APIs
+and machine learning features in production. Comfortable owning a service end to end, from
+data modeling to deployment on cloud infrastructure.
+
+SKILLS
+Python, FastAPI, SQL, Machine Learning, Pandas, NumPy, REST APIs, Git, Cloud (AWS), Docker
+
+EXPERIENCE
+Backend Engineer — Brightline Systems (2022 – Present)
+- Designed and shipped REST APIs in Python with FastAPI serving 40+ internal endpoints.
+- Built machine learning pipelines with Pandas and NumPy for demand forecasting.
+- Managed SQL schemas and query optimization for a Postgres-backed analytics service.
+- Deployed services to AWS with CI/CD and version control in Git.
+
+Software Engineering Intern — Nimbus Data (2021)
+- Implemented data processing jobs in Python and wrote unit-tested REST API endpoints.
+- Supported cloud deployment and monitoring of backend services.
+
+EDUCATION
+B.S. Computer Science — State University (2022)
